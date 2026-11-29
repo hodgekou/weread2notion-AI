@@ -7,6 +7,7 @@ so users can quickly see what changed without affecting the sync workflow.
 
 ## Unreleased
 
+- License: the project is now licensed under the GNU General Public License v3.0 instead of the MIT license. Versions up to 1.6.1, and the contributions made under them, remain available under the MIT license; its notice is kept in `NOTICE`.
 - Nest a personal thought under its matching highlight when WeRead provides a unique source range or matching source text; keep chapter reviews and ambiguous matches separate.
 - Retry dropped connections to Notion without repeating a request that could create duplicate rows or blocks.
 - Keep a book's previous notes when writing the new ones fails, and retry the book on the next sync, including after an interrupted run.

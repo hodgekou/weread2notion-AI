@@ -81,4 +81,4 @@ weread2notion export --format markdown --output weread-export
 
 [技術資料（中国語）](TECHNICAL.md) · [v1.0.0 リリースノート（中国語）](RELEASE_NOTES_v1.0.0.md)
 
-コード、ドキュメント、Notion テンプレートの調整は OpenAI ChatGPT（Codex、GPT-5 シリーズ）が生成しました。[MIT ライセンス](https://github.com/hodgekou/weread2notion-AI/blob/main/LICENSE)
+コード、ドキュメント、Notion テンプレートの調整は OpenAI ChatGPT（Codex、GPT-5 シリーズ）が生成しました。[GPL-3.0 ライセンス](https://github.com/hodgekou/weread2notion-AI/blob/main/LICENSE)

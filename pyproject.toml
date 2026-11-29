@@ -8,12 +8,12 @@ version = "2.0.0"
 description = "Sync your WeRead bookshelf, progress, highlights, notes, and reading statistics to Notion."
 readme = "README.md"
 requires-python = ">=3.10"
-license = {text = "MIT"}
+license = {text = "GPL-3.0-only"}
 authors = [{name = "hodgekou"}]
 keywords = ["weread", "wechat-reading", "notion", "reading-notes", "github-actions"]
 classifiers = [
   "Development Status :: 5 - Production/Stable",
-  "License :: OSI Approved :: MIT License",
+  "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3.10",
   "Programming Language :: Python :: 3.11",

@@ -62,4 +62,4 @@
 
 ## License
 
-[MIT](LICENSE)
+[GPL-3.0](LICENSE)。1.6.1 及之前的版本按 MIT 许可发布，见 [NOTICE](NOTICE)。

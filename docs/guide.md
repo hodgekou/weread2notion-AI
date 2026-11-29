@@ -163,4 +163,4 @@ weread2notion export --format markdown --output weread-export
 
 ## License
 
-MIT
+GPL-3.0

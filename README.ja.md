@@ -31,4 +31,4 @@
 
 不具合の報告は [GitHub Issues](https://github.com/hodgekou/weread2notion-AI/issues/new/choose) へお願いします。API キー、Cookie、トークン、個人のメモ、`.env` の内容は報告やコミットに含めないでください。
 
-コード、ドキュメント、Notion テンプレートの調整はすべて OpenAI ChatGPT（Codex、GPT-5 シリーズ）が生成しました。[MIT ライセンス](LICENSE)
+コード、ドキュメント、Notion テンプレートの調整はすべて OpenAI ChatGPT（Codex、GPT-5 シリーズ）が生成しました。[GPL-3.0 ライセンス](LICENSE)
